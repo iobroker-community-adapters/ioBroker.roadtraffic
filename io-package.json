@@ -107,7 +107,6 @@
     "mode": "daemon",
     "type": "misc-data",
     "messagebox": true,
-    "subscribe": "messagebox",
     "stopBeforeUpdate": true,
     "compact": false,
     "connectionType": "cloud",
@@ -135,6 +134,9 @@
   "objects": [
     {
       "_id": "_design/roadtraffic",
+      "type": "design",
+      "common": {},
+      "native": {},
       "language": "javascript",
       "views": {
         "listRouteIDs": {
